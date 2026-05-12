@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Fiesta de Antonio 🎉</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #1e1e1e, #3a3a3a);
+      color: white;
+      text-align: center;
+    }
+    .card {
+      margin: 80px auto;
+      padding: 30px;
+      max-width: 400px;
+      background: rgba(0,0,0,0.6);
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    }
+    h1 {
+      font-size: 28px;
+    }
+    .edad {
+      font-size: 40px;
+      margin: 10px 0;
+      color: #ffd700;
+    }
+    .info {
+      margin-top: 15px;
+      font-size: 18px;
+    }
+    .btn {
+      margin-top: 20px;
+      display: inline-block;
+      padding: 10px 20px;
+      background: #ffd700;
+      color: black;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>🎉 Estás Invitado 🎉</h1>
+    <p>A celebrar el cumpleaños de</p>
+    
+    <h2>Antonio Capilla</h2>
+    <div class="edad">40 Años</div>
+
+    <div class="info">
+      📅 13 de Junio <br>
+      ⏰ 6:00 PM <br>
+      🎈 ¡Habrá música, comida y buen ambiente!
+    </div>
+
+    <a class="btn" href="#">Confirmar asistencia</a>
+  </div>
+
+</body>
+</html>
